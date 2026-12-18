@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Between Us | Phoebe & Boo</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <div id="stars" aria-hidden="true"></div>
+
+    <main id="app">
+
+        <section id="welcome-screen">
+
+            <p class="couple-name">Phoebe & Boo</p>
+
+            <div class="card-fan">
+                <img class="card card-1" src="assets/cards/inner-world.webp" alt="">
+                <img class="card card-2" src="assets/cards/safe-place.webp" alt="">
+                <img class="card card-3" src="assets/cards/someday.webp" alt="">
+                <img class="card card-4" src="assets/cards/between-us.webp" alt="">
+                <img class="card card-5" src="assets/cards/our-story.webp" alt="">
+            </div>
+
+            <h1>Between Us</h1>
+
+            <p class="tagline">
+                One card, one story,<br>
+                a little closer.
+            </p>
+
+            <p class="description">
+                Chỉ có anh, em và những điều chưa kể.
+            </p>
+
+            <button id="start-btn">Bắt đầu</button>
+
+            <button id="resume-btn" class="btn-secondary hidden">
+                Tiếp tục buổi trò chuyện
+            </button>
+
+        </section>
+
+        <section id="promise-screen" class="hidden">
+
+            <p class="couple-name">Phoebe & Boo</p>
+
+            <span class="promise-symbol">♡</span>
+
+            <h1>Our Promise</h1>
+
+            <p class="tagline">
+                Before we begin...
+            </p>
+
+            <div class="promise-list">
+                <p>♡ Lắng nghe mà không phán xét.</p>
+                <p>♡ Chân thành nhưng luôn dịu dàng.</p>
+                <p>♡ Có thể bỏ qua bất kỳ câu hỏi nào.</p>
+                <p>♡ Không dùng những lời chia sẻ để làm tổn thương nhau.</p>
+                <p>♡ Không cần giải quyết mọi chuyện ngay hôm nay.</p>
+            </div>
+
+            <button id="accept-promise-btn">
+                Mình đồng ý
+            </button>
+
+            <button id="back-welcome-btn">
+                Quay lại
+            </button>
+
+        </section>
+
+        <section id="deck-screen" class="hidden">
+
+            <p class="couple-name">Phoebe & Boo</p>
+
+            <h1>Choose Your Deck</h1>
+
+            <p class="description">
+                Hôm nay, mình muốn kể cho nhau nghe điều gì?
+            </p>
+
+            <button id="select-all-btn" class="btn-secondary">
+                Chọn tất cả
+            </button>
+
+            <div id="deck-list"></div>
+
+            <p id="deck-summary"></p>
+
+            <button id="confirm-deck-btn" class="btn-primary" disabled>
+                Tiếp tục
+            </button>
+
+            <button id="back-promise-btn" class="btn-text">
+                Quay lại
+            </button>
+
+        </section>
+
+        <section id="player-screen" class="hidden">
+
+            <p class="couple-name">Phoebe & Boo</p>
+
+            <h1>Who's First?</h1>
+
+            <p class="description">
+                Ai sẽ là người mở lời trước hôm nay?
+            </p>
+
+            <div class="player-list">
+                <button class="player-option" data-player="Phoebe">
+                    <span class="avatar phoebe">P</span>
+                    <span>Phoebe</span>
+                </button>
+
+                <button class="player-option" data-player="Boo">
+                    <span class="avatar boo">B</span>
+                    <span>Boo</span>
+                </button>
+            </div>
+
+            <button id="random-player-btn" class="btn-secondary">
+                Để duyên số chọn ✦
+            </button>
+
+            <button id="confirm-player-btn" class="btn-primary" disabled>
+                Bắt đầu Deep Talk
+            </button>
+
+            <button id="back-deck-btn" class="btn-text">
+                Quay lại
+            </button>
+
+        </section>
+
+        <section id="game-screen" class="hidden">
+
+            <p class="couple-name">Phoebe & Boo</p>
+
+            <p id="turn-number"></p>
+
+            <div class="game-player">
+                <span id="current-avatar" class="avatar"></span>
+                <h2 id="current-player"></h2>
+                <p id="listening-player"></p>
+            </div>
+
+            <p class="description">Chọn một lá bài nhé.</p>
+
+            <div id="game-card-fan"></div>
+
+            <div id="revealed-card" class="hidden">
+
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+
+                        <div class="flip-card-back">
+                            <img id="revealed-card-image" src="" alt="">
+                        </div>
+
+                        <div class="flip-card-front">
+                            <p id="question-category"></p>
+
+                            <span class="question-symbol">✦</span>
+
+                            <p id="question-text"></p>
+
+                            <span class="question-signature">P & B</span>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="card-actions">
+
+                    <button id="next-turn-btn" class="btn-primary">
+                        Chuyển lượt ♡
+                    </button>
+
+                    <div class="secondary-actions">
+                        <button id="skip-card-btn" class="btn-text">
+                            Bỏ qua
+                        </button>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <button id="end-game-btn" class="btn-text">
+                Kết thúc buổi trò chuyện
+            </button>
+
+        </section>
+
+        <section id="summary-screen" class="hidden">
+
+            <p class="couple-name">Phoebe & Boo</p>
+
+            <span class="promise-symbol">♡</span>
+
+            <h1>Until Next Time</h1>
+
+            <p class="tagline">
+                Thank you for letting me know you
+                a little more today.
+            </p>
+
+            <div class="summary-stats">
+                <div>
+                    <span id="opened-count">0</span>
+                    <p>Lá đã mở</p>
+                </div>
+            </div>
+
+            <button id="home-btn" class="btn-primary">
+                Về trang chủ
+            </button>
+
+        </section>
+
+    </main>
+
+    <script src="js/storage.js"></script>
+    <script src="js/game.js"></script>
+    <script src="js/app.js"></script>
+
+</body>
+
+</html>

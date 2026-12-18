@@ -1,0 +1,1892 @@
+[
+  {
+    "id": "WU-001",
+    "deckId": "warm-up",
+    "depth": "getting-closer",
+    "type": "question",
+    "text": "Nếu tình yêu của chúng mình là một bộ phim, mình sẽ đặt tên là gì?"
+  },
+  {
+    "id": "WU-002",
+    "deckId": "warm-up",
+    "depth": "getting-closer",
+    "type": "question",
+    "text": "Có thói quen kỳ quặc nào của đối phương mà mình thấy đáng yêu?"
+  },
+  {
+    "id": "WU-003",
+    "deckId": "warm-up",
+    "depth": "getting-closer",
+    "type": "question",
+    "text": "Nếu có 24 giờ bên nhau không cần lo tiền bạc, mình sẽ làm gì?"
+  },
+  {
+    "id": "WU-004",
+    "deckId": "warm-up",
+    "depth": "getting-closer",
+    "type": "question",
+    "text": "Nếu đặt một biệt danh mới cho đối phương, mình sẽ chọn tên gì?"
+  },
+  {
+    "id": "WU-005",
+    "deckId": "warm-up",
+    "depth": "getting-closer",
+    "type": "question",
+    "text": "Bài hát nào khiến mình nghĩ ngay đến đối phương?"
+  },
+  {
+    "id": "WU-006",
+    "deckId": "warm-up",
+    "depth": "getting-closer",
+    "type": "question",
+    "text": "Nếu đối phương là một món ăn, đó sẽ là món gì? Vì sao?"
+  },
+  {
+    "id": "WU-007",
+    "deckId": "warm-up",
+    "depth": "getting-closer",
+    "type": "question",
+    "text": "Biểu cảm nào của đối phương khiến mình thích nhất?"
+  },
+  {
+    "id": "WU-008",
+    "deckId": "warm-up",
+    "depth": "getting-closer",
+    "type": "question",
+    "text": "Một buổi hẹn hò đơn giản nhưng lý tưởng đối với mình là như thế nào?"
+  },
+  {
+    "id": "WU-009",
+    "deckId": "warm-up",
+    "depth": "getting-closer",
+    "type": "question",
+    "text": "Có câu nói nào của đối phương mà mình vô thức bắt chước không?"
+  },
+  {
+    "id": "WU-010",
+    "deckId": "warm-up",
+    "depth": "getting-closer",
+    "type": "question",
+    "text": "Nếu được nuôi một thú cưng cùng nhau, mình muốn nuôi con gì và đặt tên là gì?"
+  },
+  {
+    "id": "WU-011",
+    "deckId": "warm-up",
+    "depth": "beneath-the-surface",
+    "type": "question",
+    "text": "Có khoảnh khắc bình thường nào khi ở bên nhau mà mình chỉ muốn thời gian trôi chậm lại một chút?"
+  },
+  {
+    "id": "WU-012",
+    "deckId": "warm-up",
+    "depth": "getting-closer",
+    "type": "question",
+    "text": "Nếu hai đứa cùng mở một quán nhỏ, mình muốn đó là quán gì?"
+  },
+  {
+    "id": "WU-013",
+    "deckId": "warm-up",
+    "depth": "getting-closer",
+    "type": "question",
+    "text": "Điều ngốc nghếch nào mình muốn làm cùng đối phương ít nhất một lần?"
+  },
+  {
+    "id": "WU-014",
+    "deckId": "warm-up",
+    "depth": "getting-closer",
+    "type": "question",
+    "text": "Nếu chọn một emoji đại diện cho hai đứa, mình sẽ chọn emoji nào?"
+  },
+  {
+    "id": "WU-015",
+    "deckId": "warm-up",
+    "depth": "getting-closer",
+    "type": "question",
+    "text": "Món ăn nào mình muốn đối phương nấu cho mình thử?"
+  },
+  {
+    "id": "WU-016",
+    "deckId": "warm-up",
+    "depth": "getting-closer",
+    "type": "question",
+    "text": "Có điều gì đối phương làm rất bình thường nhưng lại khiến mình mỉm cười?"
+  },
+  {
+    "id": "WU-017",
+    "deckId": "warm-up",
+    "depth": "getting-closer",
+    "type": "question",
+    "text": "Nếu hai đứa đổi vai cho nhau một ngày, điều đầu tiên mình sẽ làm là gì?"
+  },
+  {
+    "id": "WU-018",
+    "deckId": "warm-up",
+    "depth": "getting-closer",
+    "type": "question",
+    "text": "Mình thích được đối phương gọi bằng biệt danh nào nhất?"
+  },
+  {
+    "id": "WU-019",
+    "deckId": "warm-up",
+    "depth": "getting-closer",
+    "type": "question",
+    "text": "Nếu trời mưa cả ngày và hai đứa không thể ra ngoài, mình muốn làm gì cùng nhau?"
+  },
+  {
+    "id": "WU-020",
+    "deckId": "warm-up",
+    "depth": "getting-closer",
+    "type": "question",
+    "text": "Có sở thích nào của đối phương mà mình chưa hiểu nhưng muốn thử tìm hiểu?"
+  },
+  {
+    "id": "WU-021",
+    "deckId": "warm-up",
+    "depth": "getting-closer",
+    "type": "question",
+    "text": "Nếu cùng tham gia một chương trình truyền hình, mình nghĩ hai đứa sẽ hợp với chương trình nào?"
+  },
+  {
+    "id": "WU-022",
+    "deckId": "warm-up",
+    "depth": "getting-closer",
+    "type": "question",
+    "text": "Một món quà nhỏ không cần đắt tiền nhưng có thể khiến mình vui cả ngày là gì?"
+  },
+  {
+    "id": "WU-023",
+    "deckId": "warm-up",
+    "depth": "getting-closer",
+    "type": "question",
+    "text": "Nếu tình yêu của hai đứa có một mùi hương riêng, mình nghĩ đó sẽ là mùi gì?"
+  },
+  {
+    "id": "WU-024",
+    "deckId": "warm-up",
+    "depth": "beneath-the-surface",
+    "type": "question",
+    "text": "Mình muốn hai đứa có một thói quen dễ thương nào chỉ thuộc về riêng mình?"
+  },
+  {
+    "id": "WU-025",
+    "deckId": "warm-up",
+    "depth": "getting-closer",
+    "type": "question",
+    "text": "Nếu được chọn một địa điểm để hai đứa trốn khỏi thế giới trong một ngày, mình sẽ chọn nơi nào?"
+  },
+  {
+    "id": "WU-026",
+    "deckId": "warm-up",
+    "depth": "beneath-the-surface",
+    "type": "question",
+    "text": "Điều gì mình nghĩ hai đứa có thể nói chuyện hàng giờ mà không thấy chán?"
+  },
+  {
+    "id": "WU-027",
+    "deckId": "warm-up",
+    "depth": "getting-closer",
+    "type": "question",
+    "text": "Nếu được thiết kế một chiếc áo đôi, mình sẽ muốn in gì lên đó?"
+  },
+  {
+    "id": "WU-028",
+    "deckId": "warm-up",
+    "depth": "beneath-the-surface",
+    "type": "question",
+    "text": "Có điều gì mình muốn được đối phương chiều chuộng thêm một chút không?"
+  },
+  {
+    "id": "WU-029",
+    "deckId": "warm-up",
+    "depth": "beneath-the-surface",
+    "type": "question",
+    "text": "Nếu mỗi ngày chỉ có 15 phút dành riêng cho nhau, mình muốn dùng khoảng thời gian đó để làm gì?"
+  },
+  {
+    "id": "WU-030",
+    "deckId": "warm-up",
+    "depth": "getting-closer",
+    "type": "question",
+    "text": "Nếu được nhận một tin nhắn bất ngờ từ đối phương giữa ngày, mình muốn đó là tin nhắn gì?"
+  },
+  {
+    "id": "OS-001",
+    "deckId": "our-story",
+    "depth": "getting-closer",
+    "type": "question",
+    "text": "Khoảnh khắc nào khiến mình nhận ra đối phương không còn chỉ là bạn?"
+  },
+  {
+    "id": "OS-002",
+    "deckId": "our-story",
+    "depth": "getting-closer",
+    "type": "question",
+    "text": "Kỷ niệm nhỏ nào mình vẫn nhớ mãi?"
+  },
+  {
+    "id": "OS-003",
+    "deckId": "our-story",
+    "depth": "beneath-the-surface",
+    "type": "question",
+    "text": "Từ khi yêu nhau, mình đã thay đổi thế nào?"
+  },
+  {
+    "id": "OS-004",
+    "deckId": "our-story",
+    "depth": "getting-closer",
+    "type": "question",
+    "text": "Ấn tượng đầu tiên của mình về đối phương là gì?"
+  },
+  {
+    "id": "OS-005",
+    "deckId": "our-story",
+    "depth": "beneath-the-surface",
+    "type": "question",
+    "text": "Có điều gì mình từng hiểu lầm về đối phương khi mới quen không?"
+  },
+  {
+    "id": "OS-006",
+    "deckId": "our-story",
+    "depth": "getting-closer",
+    "type": "question",
+    "text": "Mình bắt đầu mong chờ tin nhắn của đối phương từ khi nào?"
+  },
+  {
+    "id": "OS-007",
+    "deckId": "our-story",
+    "depth": "getting-closer",
+    "type": "question",
+    "text": "Trước khi chính thức yêu nhau, có lần nào mình muốn tiến gần hơn nhưng lại ngại không?"
+  },
+  {
+    "id": "OS-008",
+    "deckId": "our-story",
+    "depth": "beneath-the-surface",
+    "type": "question",
+    "text": "Mình đã cảm thấy thế nào khi biết tình cảm của mình được đáp lại?"
+  },
+  {
+    "id": "OS-009",
+    "deckId": "our-story",
+    "depth": "getting-closer",
+    "type": "question",
+    "text": "Nếu được quay lại ngày hai đứa chính thức yêu nhau, mình muốn nói thêm điều gì?"
+  },
+  {
+    "id": "OS-010",
+    "deckId": "our-story",
+    "depth": "getting-closer",
+    "type": "question",
+    "text": "Mình nhớ gì nhất về buổi hẹn hò đầu tiên?"
+  },
+  {
+    "id": "OS-011",
+    "deckId": "our-story",
+    "depth": "getting-closer",
+    "type": "question",
+    "text": "Nụ hôn đầu tiên của hai đứa để lại trong mình cảm xúc gì?"
+  },
+  {
+    "id": "OS-012",
+    "deckId": "our-story",
+    "depth": "getting-closer",
+    "type": "question",
+    "text": "Có lần nào mình cố tình tìm lý do để được gặp đối phương không?"
+  },
+  {
+    "id": "OS-013",
+    "deckId": "our-story",
+    "depth": "getting-closer",
+    "type": "question",
+    "text": "Mình từng kể về đối phương với bạn bè bằng những lời như thế nào?"
+  },
+  {
+    "id": "OS-014",
+    "deckId": "our-story",
+    "depth": "beneath-the-surface",
+    "type": "question",
+    "text": "Có khoảnh khắc nào khiến mình nhận ra mình được yêu thương thật lòng?"
+  },
+  {
+    "id": "OS-015",
+    "deckId": "our-story",
+    "depth": "getting-closer",
+    "type": "question",
+    "text": "Lần đầu tiên nhớ đối phương đến mức chỉ muốn gặp ngay là khi nào?"
+  },
+  {
+    "id": "OS-016",
+    "deckId": "our-story",
+    "depth": "getting-closer",
+    "type": "question",
+    "text": "Có lần nào đối phương khiến mình bất ngờ vì nhớ một chi tiết rất nhỏ về mình?"
+  },
+  {
+    "id": "OS-017",
+    "deckId": "our-story",
+    "depth": "getting-closer",
+    "type": "question",
+    "text": "Món quà nào từng khiến mình cảm động nhất, bất kể giá trị của nó?"
+  },
+  {
+    "id": "OS-018",
+    "deckId": "our-story",
+    "depth": "getting-closer",
+    "type": "question",
+    "text": "Trong những lần đi ăn cùng nhau, buổi nào để lại cho mình nhiều kỷ niệm nhất?"
+  },
+  {
+    "id": "OS-019",
+    "deckId": "our-story",
+    "depth": "getting-closer",
+    "type": "question",
+    "text": "Có đoạn đường nào trở nên đặc biệt vì hai đứa từng đi qua cùng nhau?"
+  },
+  {
+    "id": "OS-020",
+    "deckId": "our-story",
+    "depth": "getting-closer",
+    "type": "question",
+    "text": "Có lần nào hai đứa cười đến mức không thể dừng lại không?"
+  },
+  {
+    "id": "OS-021",
+    "deckId": "our-story",
+    "depth": "beneath-the-surface",
+    "type": "question",
+    "text": "Một cuộc trò chuyện nào của hai đứa mà mình vẫn thường nhớ đến?"
+  },
+  {
+    "id": "OS-022",
+    "deckId": "our-story",
+    "depth": "beneath-the-surface",
+    "type": "question",
+    "text": "Lần nào mình cảm thấy tự hào nhất về đối phương?"
+  },
+  {
+    "id": "OS-023",
+    "deckId": "our-story",
+    "depth": "beneath-the-surface",
+    "type": "question",
+    "text": "Có điều gì đối phương từng làm cho mình mà mình chưa cảm ơn đúng cách?"
+  },
+  {
+    "id": "OS-024",
+    "deckId": "our-story",
+    "depth": "beneath-the-surface",
+    "type": "question",
+    "text": "Mình nhớ nhất lần nào được đối phương chăm sóc?"
+  },
+  {
+    "id": "OS-025",
+    "deckId": "our-story",
+    "depth": "beneath-the-surface",
+    "type": "question",
+    "text": "Có ngày nào vốn rất tệ nhưng trở nên tốt đẹp hơn vì có đối phương?"
+  },
+  {
+    "id": "OS-026",
+    "deckId": "our-story",
+    "depth": "no-walls-between-us",
+    "type": "question",
+    "text": "Sau lần bất đồng đầu tiên, mình đã hiểu thêm điều gì về hai đứa?"
+  },
+  {
+    "id": "OS-027",
+    "deckId": "our-story",
+    "depth": "no-walls-between-us",
+    "type": "question",
+    "text": "Có lần nào hai đứa cùng vượt qua một chuyện khó khăn khiến mình thấy trân trọng mối quan hệ hơn?"
+  },
+  {
+    "id": "OS-028",
+    "deckId": "our-story",
+    "depth": "beneath-the-surface",
+    "type": "question",
+    "text": "Mình từng có suy nghĩ gì về tình yêu mà đối phương đã khiến mình thay đổi?"
+  },
+  {
+    "id": "OS-029",
+    "deckId": "our-story",
+    "depth": "getting-closer",
+    "type": "question",
+    "text": "Có điều gì mình từng rất ngại làm trước mặt đối phương nhưng bây giờ đã thấy thoải mái?"
+  },
+  {
+    "id": "OS-030",
+    "deckId": "our-story",
+    "depth": "getting-closer",
+    "type": "question",
+    "text": "Mình nhận ra đối phương đã trở thành một phần trong thói quen hằng ngày từ khi nào?"
+  },
+  {
+    "id": "OS-031",
+    "deckId": "our-story",
+    "depth": "getting-closer",
+    "type": "question",
+    "text": "Nếu được lưu giữ nguyên vẹn một ngày đã qua của hai đứa, mình sẽ chọn ngày nào?"
+  },
+  {
+    "id": "OS-032",
+    "deckId": "our-story",
+    "depth": "getting-closer",
+    "type": "question",
+    "text": "Có khoảnh khắc nào không được chụp ảnh nhưng mình vẫn nhớ rất rõ?"
+  },
+  {
+    "id": "OS-033",
+    "deckId": "our-story",
+    "depth": "beneath-the-surface",
+    "type": "question",
+    "text": "Nếu viết một lá thư cho hai đứa vào ngày mới quen, mình sẽ viết gì?"
+  },
+  {
+    "id": "OS-034",
+    "deckId": "our-story",
+    "depth": "beneath-the-surface",
+    "type": "question",
+    "text": "Có lời hứa nhỏ nào giữa hai đứa mà mình vẫn luôn ghi nhớ?"
+  },
+  {
+    "id": "OS-035",
+    "deckId": "our-story",
+    "depth": "beneath-the-surface",
+    "type": "question",
+    "text": "Mình thấy tình cảm của hai đứa đã khác những ngày đầu như thế nào?"
+  },
+  {
+    "id": "OS-036",
+    "deckId": "our-story",
+    "depth": "no-walls-between-us",
+    "type": "question",
+    "text": "Có điều gì mình từng nghĩ sẽ không bao giờ làm vì tình yêu, nhưng rồi lại tự nguyện làm?"
+  },
+  {
+    "id": "OS-037",
+    "deckId": "our-story",
+    "depth": "getting-closer",
+    "type": "question",
+    "text": "Có lần nào một kế hoạch hẹn hò không diễn ra như dự định nhưng lại trở thành một kỷ niệm đẹp không?"
+  },
+  {
+    "id": "OS-038",
+    "deckId": "our-story",
+    "depth": "beneath-the-surface",
+    "type": "question",
+    "text": "Nếu chia câu chuyện tình yêu của hai đứa thành nhiều chương, chương hiện tại sẽ có tên gì?"
+  },
+  {
+    "id": "OS-039",
+    "deckId": "our-story",
+    "depth": "beneath-the-surface",
+    "type": "question",
+    "text": "Có điều gì về hành trình yêu nhau mà mình muốn cả hai không bao giờ quên?"
+  },
+  {
+    "id": "OS-040",
+    "deckId": "our-story",
+    "depth": "beneath-the-surface",
+    "type": "question",
+    "text": "Nhìn lại từ ngày đầu quen nhau đến hôm nay, điều gì khiến mình biết ơn nhất?"
+  },
+  {
+    "id": "IW-001",
+    "deckId": "inner-world",
+    "depth": "no-walls-between-us",
+    "type": "question",
+    "text": "Khi còn nhỏ, mình từng mong được yêu thương theo cách nào?"
+  },
+  {
+    "id": "IW-002",
+    "deckId": "inner-world",
+    "depth": "no-walls-between-us",
+    "type": "question",
+    "text": "Có phần tính cách nào mình thường giấu vì sợ không được chấp nhận?"
+  },
+  {
+    "id": "IW-003",
+    "deckId": "inner-world",
+    "depth": "no-walls-between-us",
+    "type": "question",
+    "text": "Nếu được ôm phiên bản nhỏ tuổi của mình, mình sẽ nói gì?"
+  },
+  {
+    "id": "IW-004",
+    "deckId": "inner-world",
+    "depth": "getting-closer",
+    "type": "question",
+    "text": "Kỷ niệm tuổi thơ nào khiến mình cảm thấy ấm áp nhất mỗi khi nhớ lại?"
+  },
+  {
+    "id": "IW-005",
+    "deckId": "inner-world",
+    "depth": "getting-closer",
+    "type": "question",
+    "text": "Khi còn bé, mình từng mơ ước trở thành người như thế nào?"
+  },
+  {
+    "id": "IW-006",
+    "deckId": "inner-world",
+    "depth": "beneath-the-surface",
+    "type": "question",
+    "text": "Mình đã từng có một ước mơ nào rồi dần quên mất khi trưởng thành?"
+  },
+  {
+    "id": "IW-007",
+    "deckId": "inner-world",
+    "depth": "beneath-the-surface",
+    "type": "question",
+    "text": "Ai là người có ảnh hưởng lớn nhất đến con người mình hiện tại?"
+  },
+  {
+    "id": "IW-008",
+    "deckId": "inner-world",
+    "depth": "no-walls-between-us",
+    "type": "question",
+    "text": "Khi còn nhỏ, mình thường tìm đến ai mỗi khi buồn?"
+  },
+  {
+    "id": "IW-009",
+    "deckId": "inner-world",
+    "depth": "no-walls-between-us",
+    "type": "question",
+    "text": "Có điều gì về gia đình mà mình muốn đối phương hiểu hơn?"
+  },
+  {
+    "id": "IW-010",
+    "deckId": "inner-world",
+    "depth": "no-walls-between-us",
+    "type": "question",
+    "text": "Gia đình đã ảnh hưởng thế nào đến cách mình nhìn nhận tình yêu?"
+  },
+  {
+    "id": "IW-011",
+    "deckId": "inner-world",
+    "depth": "getting-closer",
+    "type": "question",
+    "text": "Có truyền thống nào của gia đình mà mình muốn gìn giữ?"
+  },
+  {
+    "id": "IW-012",
+    "deckId": "inner-world",
+    "depth": "no-walls-between-us",
+    "type": "question",
+    "text": "Có lời nói nào từ thời thơ ấu vẫn còn ở lại trong tâm trí mình?"
+  },
+  {
+    "id": "IW-013",
+    "deckId": "inner-world",
+    "depth": "no-walls-between-us",
+    "type": "question",
+    "text": "Có điều gì mình từng rất mong được người lớn công nhận?"
+  },
+  {
+    "id": "IW-014",
+    "deckId": "inner-world",
+    "depth": "beneath-the-surface",
+    "type": "question",
+    "text": "Mình nghĩ phiên bản nhỏ tuổi của mình sẽ cảm thấy thế nào khi nhìn thấy mình hiện tại?"
+  },
+  {
+    "id": "IW-015",
+    "deckId": "inner-world",
+    "depth": "beneath-the-surface",
+    "type": "question",
+    "text": "Có điều gì mình từng không thích ở bản thân nhưng bây giờ đã học cách trân trọng?"
+  },
+  {
+    "id": "IW-016",
+    "deckId": "inner-world",
+    "depth": "no-walls-between-us",
+    "type": "question",
+    "text": "Khi không cần phải làm hài lòng bất kỳ ai, mình thực sự là người như thế nào?"
+  },
+  {
+    "id": "IW-017",
+    "deckId": "inner-world",
+    "depth": "beneath-the-surface",
+    "type": "question",
+    "text": "Có điều gì mọi người thường hiểu sai về mình?"
+  },
+  {
+    "id": "IW-018",
+    "deckId": "inner-world",
+    "depth": "beneath-the-surface",
+    "type": "question",
+    "text": "Phần nào trong con người mình mà rất ít người có cơ hội nhìn thấy?"
+  },
+  {
+    "id": "IW-019",
+    "deckId": "inner-world",
+    "depth": "getting-closer",
+    "type": "question",
+    "text": "Mình cảm thấy được là chính mình nhất vào những lúc nào?"
+  },
+  {
+    "id": "IW-020",
+    "deckId": "inner-world",
+    "depth": "beneath-the-surface",
+    "type": "question",
+    "text": "Khi ở một mình, mình thường suy nghĩ về điều gì?"
+  },
+  {
+    "id": "IW-021",
+    "deckId": "inner-world",
+    "depth": "beneath-the-surface",
+    "type": "question",
+    "text": "Có cảm xúc nào mình thường khó gọi tên hoặc diễn đạt thành lời?"
+  },
+  {
+    "id": "IW-022",
+    "deckId": "inner-world",
+    "depth": "beneath-the-surface",
+    "type": "question",
+    "text": "Khi cuộc sống trở nên quá tải, mình thường tìm về điều gì?"
+  },
+  {
+    "id": "IW-023",
+    "deckId": "inner-world",
+    "depth": "no-walls-between-us",
+    "type": "question",
+    "text": "Có khi nào mình cảm thấy mệt mỏi vì phải luôn tỏ ra ổn không?"
+  },
+  {
+    "id": "IW-024",
+    "deckId": "inner-world",
+    "depth": "beneath-the-surface",
+    "type": "question",
+    "text": "Điều gì khiến mình cảm thấy cuộc sống thật sự có ý nghĩa?"
+  },
+  {
+    "id": "IW-025",
+    "deckId": "inner-world",
+    "depth": "beneath-the-surface",
+    "type": "question",
+    "text": "Có điều gì mình đang cố gắng học cách chấp nhận ở bản thân?"
+  },
+  {
+    "id": "IW-026",
+    "deckId": "inner-world",
+    "depth": "beneath-the-surface",
+    "type": "question",
+    "text": "Mình thường tự nói với bản thân những gì khi mắc sai lầm?"
+  },
+  {
+    "id": "IW-027",
+    "deckId": "inner-world",
+    "depth": "no-walls-between-us",
+    "type": "question",
+    "text": "Có điều gì mình đã tha thứ cho người khác nhưng vẫn chưa thể tha thứ cho chính mình?"
+  },
+  {
+    "id": "IW-028",
+    "deckId": "inner-world",
+    "depth": "no-walls-between-us",
+    "type": "question",
+    "text": "Mình có đang mang theo kỳ vọng nào không thực sự xuất phát từ mong muốn của bản thân?"
+  },
+  {
+    "id": "IW-029",
+    "deckId": "inner-world",
+    "depth": "beneath-the-surface",
+    "type": "question",
+    "text": "Thành công trong mắt mình có ý nghĩa như thế nào?"
+  },
+  {
+    "id": "IW-030",
+    "deckId": "inner-world",
+    "depth": "beneath-the-surface",
+    "type": "question",
+    "text": "Có lựa chọn nào trong quá khứ đã thay đổi con người mình rất nhiều?"
+  },
+  {
+    "id": "IW-031",
+    "deckId": "inner-world",
+    "depth": "beneath-the-surface",
+    "type": "question",
+    "text": "Mình tự hào về bản thân nhất vì điều gì mà ít người biết đến?"
+  },
+  {
+    "id": "IW-032",
+    "deckId": "inner-world",
+    "depth": "beneath-the-surface",
+    "type": "question",
+    "text": "Có điều gì mình muốn thử nhưng vẫn chưa đủ can đảm?"
+  },
+  {
+    "id": "IW-033",
+    "deckId": "inner-world",
+    "depth": "beneath-the-surface",
+    "type": "question",
+    "text": "Giá trị nào mình muốn giữ gìn dù cuộc sống có thay đổi ra sao?"
+  },
+  {
+    "id": "IW-034",
+    "deckId": "inner-world",
+    "depth": "beneath-the-surface",
+    "type": "question",
+    "text": "Mình mong được người khác nhớ đến như một người thế nào?"
+  },
+  {
+    "id": "IW-035",
+    "deckId": "inner-world",
+    "depth": "beneath-the-surface",
+    "type": "question",
+    "text": "Có giai đoạn nào trong cuộc đời khiến mình trưởng thành hơn rất nhiều?"
+  },
+  {
+    "id": "IW-036",
+    "deckId": "inner-world",
+    "depth": "no-walls-between-us",
+    "type": "question",
+    "text": "Có điều gì mình đang học cách buông bỏ?"
+  },
+  {
+    "id": "IW-037",
+    "deckId": "inner-world",
+    "depth": "no-walls-between-us",
+    "type": "question",
+    "text": "Nếu không cần lo lắng về sự đánh giá của người khác, mình sẽ sống khác đi như thế nào?"
+  },
+  {
+    "id": "IW-038",
+    "deckId": "inner-world",
+    "depth": "getting-closer",
+    "type": "question",
+    "text": "Có điều gì mình muốn dành nhiều thời gian hơn cho chính bản thân?"
+  },
+  {
+    "id": "IW-039",
+    "deckId": "inner-world",
+    "depth": "no-walls-between-us",
+    "type": "question",
+    "text": "Nếu được viết một lá thư cho bản thân ở thời điểm khó khăn nhất, mình sẽ viết gì?"
+  },
+  {
+    "id": "IW-040",
+    "deckId": "inner-world",
+    "depth": "no-walls-between-us",
+    "type": "question",
+    "text": "Có điều gì về con người thật của mình mà mình mong đối phương có thể hiểu thêm?"
+  },
+  {
+    "id": "SP-001",
+    "deckId": "safe-place",
+    "depth": "no-walls-between-us",
+    "type": "question",
+    "text": "Có điều gì trong quá khứ vẫn ảnh hưởng đến cách mình yêu?"
+  },
+  {
+    "id": "SP-002",
+    "deckId": "safe-place",
+    "depth": "no-walls-between-us",
+    "type": "question",
+    "text": "Khi cảm thấy không được yêu thương, mình thường im lặng hay tìm cách đến gần?"
+  },
+  {
+    "id": "SP-003",
+    "deckId": "safe-place",
+    "depth": "no-walls-between-us",
+    "type": "question",
+    "text": "Có lúc nào mình cảm thấy cô đơn ngay cả trong một mối quan hệ?"
+  },
+  {
+    "id": "SP-004",
+    "deckId": "safe-place",
+    "depth": "beneath-the-surface",
+    "type": "question",
+    "text": "Điều gì khiến mình cảm thấy an toàn khi ở bên một người?"
+  },
+  {
+    "id": "SP-005",
+    "deckId": "safe-place",
+    "depth": "beneath-the-surface",
+    "type": "question",
+    "text": "Khi buồn, mình muốn được ôm, được lắng nghe hay được ở một mình?"
+  },
+  {
+    "id": "SP-006",
+    "deckId": "safe-place",
+    "depth": "no-walls-between-us",
+    "type": "question",
+    "text": "Có nỗi sợ nào trong tình yêu mà mình hiếm khi nói ra?"
+  },
+  {
+    "id": "SP-007",
+    "deckId": "safe-place",
+    "depth": "no-walls-between-us",
+    "type": "question",
+    "text": "Điều gì khiến mình khó đặt trọn niềm tin vào một người?"
+  },
+  {
+    "id": "SP-008",
+    "deckId": "safe-place",
+    "depth": "no-walls-between-us",
+    "type": "question",
+    "text": "Khi cảm thấy bất an, mình mong đối phương hiểu điều gì?"
+  },
+  {
+    "id": "SP-009",
+    "deckId": "safe-place",
+    "depth": "no-walls-between-us",
+    "type": "question",
+    "text": "Có lời nói tưởng chừng vô hại nào lại dễ khiến mình tổn thương?"
+  },
+  {
+    "id": "SP-010",
+    "deckId": "safe-place",
+    "depth": "beneath-the-surface",
+    "type": "question",
+    "text": "Khi khóc trước mặt đối phương, mình thường cảm thấy thế nào?"
+  },
+  {
+    "id": "SP-011",
+    "deckId": "safe-place",
+    "depth": "no-walls-between-us",
+    "type": "question",
+    "text": "Có khi nào mình nói không sao dù thật ra rất cần được quan tâm?"
+  },
+  {
+    "id": "SP-012",
+    "deckId": "safe-place",
+    "depth": "no-walls-between-us",
+    "type": "question",
+    "text": "Điều gì khiến mình cảm thấy đủ an toàn để kể về những sai lầm của bản thân?"
+  },
+  {
+    "id": "SP-013",
+    "deckId": "safe-place",
+    "depth": "no-walls-between-us",
+    "type": "question",
+    "text": "Có nỗi buồn nào mình thường chọn tự mình vượt qua?"
+  },
+  {
+    "id": "SP-014",
+    "deckId": "safe-place",
+    "depth": "beneath-the-surface",
+    "type": "question",
+    "text": "Khi không thể giải thích vì sao mình buồn, mình muốn đối phương ở bên như thế nào?"
+  },
+  {
+    "id": "SP-015",
+    "deckId": "safe-place",
+    "depth": "no-walls-between-us",
+    "type": "question",
+    "text": "Có điều gì khiến mình dễ cảm thấy bị bỏ rơi, dù đối phương không cố ý?"
+  },
+  {
+    "id": "SP-016",
+    "deckId": "safe-place",
+    "depth": "no-walls-between-us",
+    "type": "question",
+    "text": "Khi cảm thấy mình chưa đủ tốt, mình mong được yêu thương theo cách nào?"
+  },
+  {
+    "id": "SP-017",
+    "deckId": "safe-place",
+    "depth": "no-walls-between-us",
+    "type": "question",
+    "text": "Có khi nào mình ngại nhờ giúp đỡ vì sợ trở thành gánh nặng không?"
+  },
+  {
+    "id": "SP-018",
+    "deckId": "safe-place",
+    "depth": "no-walls-between-us",
+    "type": "question",
+    "text": "Mình thường làm gì để bảo vệ bản thân khi sợ bị tổn thương?"
+  },
+  {
+    "id": "SP-019",
+    "deckId": "safe-place",
+    "depth": "no-walls-between-us",
+    "type": "question",
+    "text": "Có điều gì khiến mình cảm thấy khó khăn khi đón nhận tình yêu?"
+  },
+  {
+    "id": "SP-020",
+    "deckId": "safe-place",
+    "depth": "no-walls-between-us",
+    "type": "question",
+    "text": "Khi đối phương cần không gian riêng, mình thường có cảm xúc gì?"
+  },
+  {
+    "id": "SP-021",
+    "deckId": "safe-place",
+    "depth": "no-walls-between-us",
+    "type": "question",
+    "text": "Có lúc nào mình lo rằng những điểm chưa hoàn hảo sẽ khiến đối phương bớt yêu mình?"
+  },
+  {
+    "id": "SP-022",
+    "deckId": "safe-place",
+    "depth": "beneath-the-surface",
+    "type": "question",
+    "text": "Điều gì giúp mình cảm thấy được lắng nghe mà không bị phán xét?"
+  },
+  {
+    "id": "SP-023",
+    "deckId": "safe-place",
+    "depth": "no-walls-between-us",
+    "type": "question",
+    "text": "Khi một ký ức buồn bất chợt quay lại, mình muốn được đồng hành như thế nào?"
+  },
+  {
+    "id": "SP-024",
+    "deckId": "safe-place",
+    "depth": "no-walls-between-us",
+    "type": "question",
+    "text": "Mình có dễ dàng tin vào những lời yêu thương không? Vì sao?"
+  },
+  {
+    "id": "SP-025",
+    "deckId": "safe-place",
+    "depth": "no-walls-between-us",
+    "type": "question",
+    "text": "Có điều gì mình muốn đối phương kiên nhẫn hơn trong quá trình mình học cách mở lòng?"
+  },
+  {
+    "id": "SP-026",
+    "deckId": "safe-place",
+    "depth": "no-walls-between-us",
+    "type": "question",
+    "text": "Khi cảm thấy ghen tuông, mình nghĩ cảm xúc nào đang nằm phía sau sự ghen tuông ấy?"
+  },
+  {
+    "id": "SP-027",
+    "deckId": "safe-place",
+    "depth": "no-walls-between-us",
+    "type": "question",
+    "text": "Có khi nào mình sợ bộc lộ cảm xúc vì không muốn làm mất không khí vui vẻ của hai đứa?"
+  },
+  {
+    "id": "SP-028",
+    "deckId": "safe-place",
+    "depth": "beneath-the-surface",
+    "type": "question",
+    "text": "Điều gì giúp mình bình tâm khi bắt đầu suy nghĩ quá nhiều?"
+  },
+  {
+    "id": "SP-029",
+    "deckId": "safe-place",
+    "depth": "beneath-the-surface",
+    "type": "question",
+    "text": "Mình mong đối phương phản ứng thế nào khi mình chưa sẵn sàng kể một chuyện nào đó?"
+  },
+  {
+    "id": "SP-030",
+    "deckId": "safe-place",
+    "depth": "beneath-the-surface",
+    "type": "question",
+    "text": "Khi đang trải qua một ngày tồi tệ, lời động viên như thế nào thực sự có ích với mình?"
+  },
+  {
+    "id": "SP-031",
+    "deckId": "safe-place",
+    "depth": "beneath-the-surface",
+    "type": "question",
+    "text": "Có kiểu an ủi nào xuất phát từ ý tốt nhưng lại không phù hợp với mình?"
+  },
+  {
+    "id": "SP-032",
+    "deckId": "safe-place",
+    "depth": "no-walls-between-us",
+    "type": "question",
+    "text": "Mình cảm thấy thế nào khi được yêu thương ngay cả lúc mình chẳng làm được điều gì đặc biệt?"
+  },
+  {
+    "id": "SP-033",
+    "deckId": "safe-place",
+    "depth": "no-walls-between-us",
+    "type": "question",
+    "text": "Có điều gì mình đang học cách không còn tự trách bản thân?"
+  },
+  {
+    "id": "SP-034",
+    "deckId": "safe-place",
+    "depth": "no-walls-between-us",
+    "type": "question",
+    "text": "Mình cần điều gì để có thể tin tưởng trở lại sau khi bị tổn thương?"
+  },
+  {
+    "id": "SP-035",
+    "deckId": "safe-place",
+    "depth": "beneath-the-surface",
+    "type": "question",
+    "text": "Có lúc nào mình cần được xác nhận rằng cảm xúc của mình là đáng được lắng nghe?"
+  },
+  {
+    "id": "SP-036",
+    "deckId": "safe-place",
+    "depth": "no-walls-between-us",
+    "type": "question",
+    "text": "Khi không còn đủ năng lượng để cố gắng, mình mong đối phương hiểu điều gì?"
+  },
+  {
+    "id": "SP-037",
+    "deckId": "safe-place",
+    "depth": "no-walls-between-us",
+    "type": "question",
+    "text": "Có điều gì mình muốn được phép từ chối mà không cảm thấy có lỗi?"
+  },
+  {
+    "id": "SP-038",
+    "deckId": "safe-place",
+    "depth": "beneath-the-surface",
+    "type": "question",
+    "text": "Mình mong hai đứa đối xử với những bí mật đã chia sẻ cho nhau như thế nào?"
+  },
+  {
+    "id": "SP-039",
+    "deckId": "safe-place",
+    "depth": "beneath-the-surface",
+    "type": "question",
+    "text": "Một dấu hiệu nhỏ nào giúp mình biết rằng mình có thể hạ sự phòng bị khi ở bên đối phương?"
+  },
+  {
+    "id": "SP-040",
+    "deckId": "safe-place",
+    "depth": "no-walls-between-us",
+    "type": "question",
+    "text": "Nếu có thể nói một điều mà không sợ bị hiểu lầm hay đánh giá, lúc này mình muốn nói gì?"
+  },
+  {
+    "id": "BU-001",
+    "deckId": "between-us",
+    "depth": "no-walls-between-us",
+    "type": "question",
+    "text": "Có nhu cầu tình cảm nào mình chưa nói rõ?"
+  },
+  {
+    "id": "BU-002",
+    "deckId": "between-us",
+    "depth": "no-walls-between-us",
+    "type": "question",
+    "text": "Có điều gì về những mối tình trước đây mình muốn đối phương hiểu?"
+  },
+  {
+    "id": "BU-003",
+    "deckId": "between-us",
+    "depth": "no-walls-between-us",
+    "type": "question",
+    "text": "Có lúc nào mình cảm thấy phải thu nhỏ bản thân để giữ gìn mối quan hệ?"
+  },
+  {
+    "id": "BU-004",
+    "deckId": "between-us",
+    "depth": "beneath-the-surface",
+    "type": "question",
+    "text": "Theo mình, được yêu và cảm nhận được tình yêu khác nhau như thế nào?"
+  },
+  {
+    "id": "BU-005",
+    "deckId": "between-us",
+    "depth": "no-walls-between-us",
+    "type": "question",
+    "text": "Mình có đang nhận được tình yêu theo cách mà mình mong muốn không?"
+  },
+  {
+    "id": "BU-006",
+    "deckId": "between-us",
+    "depth": "no-walls-between-us",
+    "type": "question",
+    "text": "Có điều gì mình thường mong đối phương tự hiểu mà chưa từng nói ra?"
+  },
+  {
+    "id": "BU-007",
+    "deckId": "between-us",
+    "depth": "beneath-the-surface",
+    "type": "question",
+    "text": "Mình cảm nhận sự chủ động trong tình yêu qua những hành động nào?"
+  },
+  {
+    "id": "BU-008",
+    "deckId": "between-us",
+    "depth": "no-walls-between-us",
+    "type": "question",
+    "text": "Có khi nào mình cảm thấy mình đang cố gắng nhiều hơn đối phương không?"
+  },
+  {
+    "id": "BU-009",
+    "deckId": "between-us",
+    "depth": "no-walls-between-us",
+    "type": "question",
+    "text": "Đối với mình, thế nào là được ưu tiên trong một mối quan hệ?"
+  },
+  {
+    "id": "BU-010",
+    "deckId": "between-us",
+    "depth": "no-walls-between-us",
+    "type": "question",
+    "text": "Việc công khai hay giữ riêng tư chuyện tình cảm có ý nghĩa như thế nào đối với mình?"
+  },
+  {
+    "id": "BU-011",
+    "deckId": "between-us",
+    "depth": "no-walls-between-us",
+    "type": "question",
+    "text": "Mình mong đối phương giới thiệu mình như thế nào với những người quan trọng trong cuộc sống của họ?"
+  },
+  {
+    "id": "BU-012",
+    "deckId": "between-us",
+    "depth": "no-walls-between-us",
+    "type": "question",
+    "text": "Mình nghĩ thế nào về việc giữ liên lạc với người yêu cũ khi đang trong một mối quan hệ?"
+  },
+  {
+    "id": "BU-013",
+    "deckId": "between-us",
+    "depth": "no-walls-between-us",
+    "type": "question",
+    "text": "Có khi nào mình vô thức so sánh tình yêu hiện tại với những mối tình trong quá khứ không?"
+  },
+  {
+    "id": "BU-014",
+    "deckId": "between-us",
+    "depth": "no-walls-between-us",
+    "type": "question",
+    "text": "Theo mình, đâu là ranh giới phù hợp khi hai đứa có những mối quan hệ bạn bè riêng?"
+  },
+  {
+    "id": "BU-015",
+    "deckId": "between-us",
+    "depth": "beneath-the-surface",
+    "type": "question",
+    "text": "Đối với mình, sự chung thủy bao gồm những điều gì ngoài việc không ngoại tình?"
+  },
+  {
+    "id": "BU-016",
+    "deckId": "between-us",
+    "depth": "beneath-the-surface",
+    "type": "question",
+    "text": "Mình nghĩ hai người yêu nhau nên chia sẻ với nhau đến mức nào về cuộc sống cá nhân?"
+  },
+  {
+    "id": "BU-017",
+    "deckId": "between-us",
+    "depth": "beneath-the-surface",
+    "type": "question",
+    "text": "Có sự khác biệt nào giữa hai đứa mà mình đang học cách chấp nhận?"
+  },
+  {
+    "id": "BU-018",
+    "deckId": "between-us",
+    "depth": "no-walls-between-us",
+    "type": "question",
+    "text": "Có điều gì mình từng nhường nhịn nhưng thật ra vẫn chưa cảm thấy thoải mái?"
+  },
+  {
+    "id": "BU-019",
+    "deckId": "between-us",
+    "depth": "no-walls-between-us",
+    "type": "question",
+    "text": "Khi hai đứa bất đồng, điều gì mình mong cả hai tuyệt đối không làm?"
+  },
+  {
+    "id": "BU-020",
+    "deckId": "between-us",
+    "depth": "no-walls-between-us",
+    "type": "question",
+    "text": "Khi xảy ra mâu thuẫn, mình muốn giải quyết ngay hay cần thời gian suy nghĩ trước?"
+  },
+  {
+    "id": "BU-021",
+    "deckId": "between-us",
+    "depth": "beneath-the-surface",
+    "type": "question",
+    "text": "Một lời xin lỗi chân thành đối với mình cần có những gì?"
+  },
+  {
+    "id": "BU-022",
+    "deckId": "between-us",
+    "depth": "no-walls-between-us",
+    "type": "question",
+    "text": "Có vấn đề nào giữa hai đứa mà mình cảm thấy vẫn chưa thực sự được giải quyết?"
+  },
+  {
+    "id": "BU-023",
+    "deckId": "between-us",
+    "depth": "no-walls-between-us",
+    "type": "question",
+    "text": "Có khi nào mình cảm thấy đối phương đang nghe lời mình nói nhưng chưa hiểu điều mình muốn truyền đạt?"
+  },
+  {
+    "id": "BU-024",
+    "deckId": "between-us",
+    "depth": "beneath-the-surface",
+    "type": "question",
+    "text": "Mình mong hai đứa góp ý cho nhau như thế nào để không làm tổn thương lòng tự trọng của nhau?"
+  },
+  {
+    "id": "BU-025",
+    "deckId": "between-us",
+    "depth": "beneath-the-surface",
+    "type": "question",
+    "text": "Có thói quen nào trong cách giao tiếp của hai đứa mà mình muốn cùng nhau cải thiện?"
+  },
+  {
+    "id": "BU-026",
+    "deckId": "between-us",
+    "depth": "beneath-the-surface",
+    "type": "question",
+    "text": "Khi đối phương quá bận rộn, mình mong hai đứa duy trì sự kết nối như thế nào?"
+  },
+  {
+    "id": "BU-027",
+    "deckId": "between-us",
+    "depth": "beneath-the-surface",
+    "type": "question",
+    "text": "Mình nghĩ thế nào về việc mỗi người vẫn có một cuộc sống riêng khi yêu nhau?"
+  },
+  {
+    "id": "BU-028",
+    "deckId": "between-us",
+    "depth": "beneath-the-surface",
+    "type": "question",
+    "text": "Mình mong hai đứa chia sẻ trách nhiệm và chi phí trong những buổi hẹn hò như thế nào?"
+  },
+  {
+    "id": "BU-029",
+    "deckId": "between-us",
+    "depth": "beneath-the-surface",
+    "type": "question",
+    "text": "Có kỳ vọng nào về tình yêu mà mình nhận ra không nhất thiết đối phương phải đáp ứng?"
+  },
+  {
+    "id": "BU-030",
+    "deckId": "between-us",
+    "depth": "no-walls-between-us",
+    "type": "question",
+    "text": "Mình có đang yêu đối phương vì con người hiện tại của họ, hay đôi khi vẫn mong họ trở thành một phiên bản khác?"
+  },
+  {
+    "id": "BU-031",
+    "deckId": "between-us",
+    "depth": "beneath-the-surface",
+    "type": "question",
+    "text": "Có điều gì mình muốn đối phương góp ý thẳng thắn với mình hơn?"
+  },
+  {
+    "id": "BU-032",
+    "deckId": "between-us",
+    "depth": "beneath-the-surface",
+    "type": "question",
+    "text": "Mình nghĩ sự quan tâm khác với sự kiểm soát ở điểm nào?"
+  },
+  {
+    "id": "BU-033",
+    "deckId": "between-us",
+    "depth": "no-walls-between-us",
+    "type": "question",
+    "text": "Mình mong hai đứa làm gì khi một người cảm thấy tình yêu đang dần trở thành thói quen?"
+  },
+  {
+    "id": "BU-034",
+    "deckId": "between-us",
+    "depth": "beneath-the-surface",
+    "type": "question",
+    "text": "Điều gì mình muốn hai đứa tiếp tục duy trì dù đã yêu nhau rất lâu?"
+  },
+  {
+    "id": "BU-035",
+    "deckId": "between-us",
+    "depth": "beneath-the-surface",
+    "type": "question",
+    "text": "Theo mình, đâu là điểm mạnh nhất trong mối quan hệ của hai đứa?"
+  },
+  {
+    "id": "BU-036",
+    "deckId": "between-us",
+    "depth": "beneath-the-surface",
+    "type": "question",
+    "text": "Có điều gì mình nghĩ bản thân có thể làm tốt hơn để yêu thương đối phương?"
+  },
+  {
+    "id": "BU-037",
+    "deckId": "between-us",
+    "depth": "no-walls-between-us",
+    "type": "question",
+    "text": "Có sự thật nào về mối quan hệ mà mình từng ngại đối diện?"
+  },
+  {
+    "id": "BU-038",
+    "deckId": "between-us",
+    "depth": "no-walls-between-us",
+    "type": "question",
+    "text": "Nếu có thể thay đổi một điều trong cách hai đứa yêu nhau, mình muốn thay đổi điều gì?"
+  },
+  {
+    "id": "BU-039",
+    "deckId": "between-us",
+    "depth": "beneath-the-surface",
+    "type": "question",
+    "text": "Đối với mình, lựa chọn tiếp tục yêu một người mỗi ngày có ý nghĩa như thế nào?"
+  },
+  {
+    "id": "BU-040",
+    "deckId": "between-us",
+    "depth": "beneath-the-surface",
+    "type": "question",
+    "text": "Nếu hôm nay hai đứa cùng viết lại một lời hẹn dành cho nhau, mình muốn lời hẹn ấy chứa đựng điều gì?"
+  },
+  {
+    "id": "SD-001",
+    "deckId": "someday",
+    "depth": "getting-closer",
+    "type": "question",
+    "text": "Mình tưởng tượng cuộc sống hai đứa sau năm năm thế nào?"
+  },
+  {
+    "id": "SD-002",
+    "deckId": "someday",
+    "depth": "beneath-the-surface",
+    "type": "question",
+    "text": "Nếu phải yêu xa vì công việc, mình muốn cùng nhau vượt qua thế nào?"
+  },
+  {
+    "id": "SD-003",
+    "deckId": "someday",
+    "depth": "getting-closer",
+    "type": "question",
+    "text": "Một mái nhà hạnh phúc trong tưởng tượng của mình trông ra sao?"
+  },
+  {
+    "id": "SD-004",
+    "deckId": "someday",
+    "depth": "getting-closer",
+    "type": "question",
+    "text": "Địa điểm nào mình nhất định muốn cùng đối phương đặt chân đến trong tương lai?"
+  },
+  {
+    "id": "SD-005",
+    "deckId": "someday",
+    "depth": "getting-closer",
+    "type": "question",
+    "text": "Có trải nghiệm nào mình muốn dành lần đầu tiên cho cả hai?"
+  },
+  {
+    "id": "SD-006",
+    "deckId": "someday",
+    "depth": "getting-closer",
+    "type": "question",
+    "text": "Mình tưởng tượng một buổi sáng khi hai đứa sống chung sẽ như thế nào?"
+  },
+  {
+    "id": "SD-007",
+    "deckId": "someday",
+    "depth": "getting-closer",
+    "type": "question",
+    "text": "Nếu cùng nhau lập một danh sách những điều muốn làm trong đời, mình sẽ viết điều gì đầu tiên?"
+  },
+  {
+    "id": "SD-008",
+    "deckId": "someday",
+    "depth": "getting-closer",
+    "type": "question",
+    "text": "Có kỹ năng mới nào mình muốn hai đứa cùng học?"
+  },
+  {
+    "id": "SD-009",
+    "deckId": "someday",
+    "depth": "getting-closer",
+    "type": "question",
+    "text": "Mình muốn tạo ra truyền thống gì cho những ngày kỷ niệm sau này?"
+  },
+  {
+    "id": "SD-010",
+    "deckId": "someday",
+    "depth": "getting-closer",
+    "type": "question",
+    "text": "Nếu được cùng nhau sống ở một thành phố khác trong một năm, mình sẽ chọn nơi nào?"
+  },
+  {
+    "id": "SD-011",
+    "deckId": "someday",
+    "depth": "beneath-the-surface",
+    "type": "question",
+    "text": "Mình muốn đối phương đồng hành như thế nào trên con đường phát triển sự nghiệp của mình?"
+  },
+  {
+    "id": "SD-012",
+    "deckId": "someday",
+    "depth": "beneath-the-surface",
+    "type": "question",
+    "text": "Có ước mơ cá nhân nào mình mong vẫn giữ được khi xây dựng tương lai cùng nhau?"
+  },
+  {
+    "id": "SD-013",
+    "deckId": "someday",
+    "depth": "no-walls-between-us",
+    "type": "question",
+    "text": "Nếu cơ hội nghề nghiệp của hai đứa dẫn về hai hướng khác nhau, mình mong cả hai sẽ đưa ra quyết định thế nào?"
+  },
+  {
+    "id": "SD-014",
+    "deckId": "someday",
+    "depth": "beneath-the-surface",
+    "type": "question",
+    "text": "Đối với mình, thế nào là đủ ổn định để bước sang một giai đoạn mới trong tình yêu?"
+  },
+  {
+    "id": "SD-015",
+    "deckId": "someday",
+    "depth": "no-walls-between-us",
+    "type": "question",
+    "text": "Mình mong hai đứa xây dựng kế hoạch tài chính chung như thế nào nếu sau này sống cùng nhau?"
+  },
+  {
+    "id": "SD-016",
+    "deckId": "someday",
+    "depth": "no-walls-between-us",
+    "type": "question",
+    "text": "Nếu một trong hai gặp khó khăn về công việc hoặc tài chính, mình mong cả hai sẽ cùng đối diện ra sao?"
+  },
+  {
+    "id": "SD-017",
+    "deckId": "someday",
+    "depth": "beneath-the-surface",
+    "type": "question",
+    "text": "Mình có suy nghĩ như thế nào về hôn nhân?"
+  },
+  {
+    "id": "SD-018",
+    "deckId": "someday",
+    "depth": "beneath-the-surface",
+    "type": "question",
+    "text": "Nếu một ngày hai đứa quyết định kết hôn, mình mong ngày ấy sẽ diễn ra như thế nào?"
+  },
+  {
+    "id": "SD-019",
+    "deckId": "someday",
+    "depth": "no-walls-between-us",
+    "type": "question",
+    "text": "Mình có mong muốn trở thành cha mẹ trong tương lai không? Vì sao?"
+  },
+  {
+    "id": "SD-020",
+    "deckId": "someday",
+    "depth": "beneath-the-surface",
+    "type": "question",
+    "text": "Nếu sống chung, mình muốn hai đứa phân chia công việc nhà như thế nào?"
+  },
+  {
+    "id": "SD-021",
+    "deckId": "someday",
+    "depth": "beneath-the-surface",
+    "type": "question",
+    "text": "Mình mong mối quan hệ của hai đứa với gia đình hai bên sẽ ra sao?"
+  },
+  {
+    "id": "SD-022",
+    "deckId": "someday",
+    "depth": "beneath-the-surface",
+    "type": "question",
+    "text": "Có điều gì mình muốn chuẩn bị cho bản thân trước khi xây dựng một gia đình?"
+  },
+  {
+    "id": "SD-023",
+    "deckId": "someday",
+    "depth": "no-walls-between-us",
+    "type": "question",
+    "text": "Nếu kế hoạch tương lai của hai đứa không diễn ra như mong đợi, mình muốn cả hai thích nghi như thế nào?"
+  },
+  {
+    "id": "SD-024",
+    "deckId": "someday",
+    "depth": "getting-closer",
+    "type": "question",
+    "text": "Có cột mốc nào trong cuộc đời mà mình mong đối phương sẽ có mặt để chứng kiến?"
+  },
+  {
+    "id": "SD-025",
+    "deckId": "someday",
+    "depth": "getting-closer",
+    "type": "question",
+    "text": "Khi nghĩ về tương lai của hai đứa, điều gì khiến mình háo hức nhất?"
+  },
+  {
+    "id": "SD-026",
+    "deckId": "someday",
+    "depth": "no-walls-between-us",
+    "type": "question",
+    "text": "Có điều gì về tương lai chung mà mình vẫn còn băn khoăn?"
+  },
+  {
+    "id": "SD-027",
+    "deckId": "someday",
+    "depth": "beneath-the-surface",
+    "type": "question",
+    "text": "Mình muốn hai đứa cùng trưởng thành nhưng vẫn giữ được những nét riêng của mỗi người như thế nào?"
+  },
+  {
+    "id": "SD-028",
+    "deckId": "someday",
+    "depth": "getting-closer",
+    "type": "question",
+    "text": "Nếu một ngày cả hai đã già, mình tưởng tượng hai đứa sẽ dành thời gian bên nhau ra sao?"
+  },
+  {
+    "id": "SD-029",
+    "deckId": "someday",
+    "depth": "getting-closer",
+    "type": "question",
+    "text": "Mình muốn phiên bản của hai đứa trong tương lai cảm ơn hai đứa ở hiện tại vì điều gì?"
+  },
+  {
+    "id": "SD-030",
+    "deckId": "someday",
+    "depth": "getting-closer",
+    "type": "question",
+    "text": "Nếu được gửi một lời nhắn đến chúng mình của mười năm sau, mình sẽ nói gì?"
+  },
+  {
+    "id": "AD-001",
+    "deckId": "after-dark",
+    "depth": "getting-closer",
+    "type": "question",
+    "text": "Điều gì ở đối phương khiến mình bị thu hút nhất?"
+  },
+  {
+    "id": "AD-002",
+    "deckId": "after-dark",
+    "depth": "beneath-the-surface",
+    "type": "question",
+    "text": "Kiểu tiếp xúc cơ thể nào khiến mình cảm thấy được yêu thương và an toàn?"
+  },
+  {
+    "id": "AD-003",
+    "deckId": "after-dark",
+    "depth": "no-walls-between-us",
+    "type": "question",
+    "text": "Có mong muốn hay ranh giới nào về sự thân mật mình muốn chia sẻ?"
+  },
+  {
+    "id": "AD-004",
+    "deckId": "after-dark",
+    "depth": "getting-closer",
+    "type": "question",
+    "text": "Đặc điểm nào trên cơ thể đối phương mà mình đặc biệt yêu thích?"
+  },
+  {
+    "id": "AD-005",
+    "deckId": "after-dark",
+    "depth": "getting-closer",
+    "type": "question",
+    "text": "Có ánh mắt nào của đối phương khiến mình bất giác ngại ngùng không?"
+  },
+  {
+    "id": "AD-006",
+    "deckId": "after-dark",
+    "depth": "getting-closer",
+    "type": "question",
+    "text": "Khi nào mình cảm thấy đối phương quyến rũ nhất?"
+  },
+  {
+    "id": "AD-007",
+    "deckId": "after-dark",
+    "depth": "getting-closer",
+    "type": "question",
+    "text": "Có cử chỉ vô thức nào của đối phương khiến tim mình đập nhanh hơn không?"
+  },
+  {
+    "id": "AD-008",
+    "deckId": "after-dark",
+    "depth": "beneath-the-surface",
+    "type": "question",
+    "text": "Mình thích được đối phương hôn ở đâu nhất?"
+  },
+  {
+    "id": "AD-009",
+    "deckId": "after-dark",
+    "depth": "getting-closer",
+    "type": "question",
+    "text": "Mình thích những cái ôm bất ngờ hay những cái ôm thật lâu hơn?"
+  },
+  {
+    "id": "AD-010",
+    "deckId": "after-dark",
+    "depth": "getting-closer",
+    "type": "question",
+    "text": "Có khoảnh khắc nào ở bên đối phương khiến mình chỉ muốn kéo người ấy lại gần hơn?"
+  },
+  {
+    "id": "AD-011",
+    "deckId": "after-dark",
+    "depth": "beneath-the-surface",
+    "type": "question",
+    "text": "Mình thích được đối phương chủ động thể hiện sự thân mật như thế nào?"
+  },
+  {
+    "id": "AD-012",
+    "deckId": "after-dark",
+    "depth": "getting-closer",
+    "type": "question",
+    "text": "Có lời thì thầm nào mình muốn được nghe khi hai đứa ở cạnh nhau?"
+  },
+  {
+    "id": "AD-013",
+    "deckId": "after-dark",
+    "depth": "beneath-the-surface",
+    "type": "question",
+    "text": "Điều gì khiến mình cảm thấy bản thân thật sự hấp dẫn trong mắt đối phương?"
+  },
+  {
+    "id": "AD-014",
+    "deckId": "after-dark",
+    "depth": "beneath-the-surface",
+    "type": "question",
+    "text": "Mình thích được khen về ngoại hình hay về sức hấp dẫn của mình như thế nào?"
+  },
+  {
+    "id": "AD-015",
+    "deckId": "after-dark",
+    "depth": "no-walls-between-us",
+    "type": "question",
+    "text": "Có điều gì về cơ thể mình khiến mình thiếu tự tin khi ở gần đối phương không?"
+  },
+  {
+    "id": "AD-016",
+    "deckId": "after-dark",
+    "depth": "getting-closer",
+    "type": "question",
+    "text": "Mình cảm thấy thế nào khi hai đứa có thể nằm cạnh nhau mà chẳng cần nói gì?"
+  },
+  {
+    "id": "AD-017",
+    "deckId": "after-dark",
+    "depth": "no-walls-between-us",
+    "type": "question",
+    "text": "Đối với mình, sự thân mật về cảm xúc ảnh hưởng thế nào đến ham muốn gần gũi về thể xác?"
+  },
+  {
+    "id": "AD-018",
+    "deckId": "after-dark",
+    "depth": "no-walls-between-us",
+    "type": "question",
+    "text": "Mình có dễ dàng bày tỏ ham muốn gần gũi với đối phương không? Vì sao?"
+  },
+  {
+    "id": "AD-019",
+    "deckId": "after-dark",
+    "depth": "getting-closer",
+    "type": "question",
+    "text": "Mình muốn một buổi tối lãng mạn chỉ có hai đứa diễn ra như thế nào?"
+  },
+  {
+    "id": "AD-020",
+    "deckId": "after-dark",
+    "depth": "no-walls-between-us",
+    "type": "question",
+    "text": "Có trải nghiệm thân mật nào mình tò mò và muốn cùng đối phương trò chuyện trước khi thử không?"
+  },
+  {
+    "id": "AD-021",
+    "deckId": "after-dark",
+    "depth": "beneath-the-surface",
+    "type": "question",
+    "text": "Mình thích sự gần gũi diễn ra tự nhiên hay được tạo không khí lãng mạn từ trước?"
+  },
+  {
+    "id": "AD-022",
+    "deckId": "after-dark",
+    "depth": "beneath-the-surface",
+    "type": "question",
+    "text": "Mình mong đối phương làm gì để mình cảm thấy được quan tâm sau những khoảnh khắc thân mật?"
+  },
+  {
+    "id": "AD-023",
+    "deckId": "after-dark",
+    "depth": "no-walls-between-us",
+    "type": "question",
+    "text": "Có điều gì mình từng ngại nói về nhu cầu thân mật của bản thân?"
+  },
+  {
+    "id": "AD-024",
+    "deckId": "after-dark",
+    "depth": "no-walls-between-us",
+    "type": "question",
+    "text": "Mình muốn hai đứa trao đổi thế nào khi có nhu cầu gần gũi khác nhau?"
+  },
+  {
+    "id": "AD-025",
+    "deckId": "after-dark",
+    "depth": "no-walls-between-us",
+    "type": "question",
+    "text": "Mình muốn đối phương phản ứng như thế nào khi mình không có tâm trạng thân mật?"
+  },
+  {
+    "id": "AD-026",
+    "deckId": "after-dark",
+    "depth": "beneath-the-surface",
+    "type": "question",
+    "text": "Mình cảm thấy thế nào về việc thể hiện tình cảm bằng tiếp xúc cơ thể ở nơi công cộng?"
+  },
+  {
+    "id": "AD-027",
+    "deckId": "after-dark",
+    "depth": "no-walls-between-us",
+    "type": "question",
+    "text": "Mình muốn hai đứa thể hiện sự đồng thuận như thế nào khi tiến đến những khoảnh khắc thân mật hơn?"
+  },
+  {
+    "id": "AD-028",
+    "deckId": "after-dark",
+    "depth": "no-walls-between-us",
+    "type": "question",
+    "text": "Mình có những mong muốn gì về sự riêng tư trong đời sống thân mật của hai đứa?"
+  },
+  {
+    "id": "AD-029",
+    "deckId": "after-dark",
+    "depth": "beneath-the-surface",
+    "type": "question",
+    "text": "Mình nghĩ điều gì giúp hai đứa duy trì sự hấp dẫn dành cho nhau khi đã yêu lâu?"
+  },
+  {
+    "id": "AD-030",
+    "deckId": "after-dark",
+    "depth": "beneath-the-surface",
+    "type": "question",
+    "text": "Ngoài sự hấp dẫn về thể xác, điều gì khiến mình khao khát được gần gũi với đối phương?"
+  },
+  {
+    "id": "WC-001",
+    "deckId": "wild-card",
+    "depth": "getting-closer",
+    "type": "action",
+    "text": "Ôm nhau 30 giây nếu cả hai muốn."
+  },
+  {
+    "id": "WC-002",
+    "deckId": "wild-card",
+    "depth": "beneath-the-surface",
+    "type": "action",
+    "text": "Nhìn vào mắt nhau và nói ba điều mình trân trọng."
+  },
+  {
+    "id": "WC-003",
+    "deckId": "wild-card",
+    "depth": "beneath-the-surface",
+    "type": "action",
+    "text": "Kể lý do mình muốn tiếp tục đồng hành cùng đối phương."
+  },
+  {
+    "id": "WC-004",
+    "deckId": "wild-card",
+    "depth": "getting-closer",
+    "type": "action",
+    "text": "Nắm tay đối phương và nói một điều mình muốn người ấy luôn ghi nhớ."
+  },
+  {
+    "id": "WC-005",
+    "deckId": "wild-card",
+    "depth": "getting-closer",
+    "type": "action",
+    "text": "Dành cho đối phương một lời khen không liên quan đến ngoại hình."
+  },
+  {
+    "id": "WC-006",
+    "deckId": "wild-card",
+    "depth": "getting-closer",
+    "type": "action",
+    "text": "Hoàn thành câu nói: Cảm ơn vì đã xuất hiện trong cuộc đời mình, bởi vì…"
+  },
+  {
+    "id": "WC-007",
+    "deckId": "wild-card",
+    "depth": "getting-closer",
+    "type": "action",
+    "text": "Chọn một bài hát và cùng nhau lắng nghe trọn vẹn bài hát ấy."
+  },
+  {
+    "id": "WC-008",
+    "deckId": "wild-card",
+    "depth": "getting-closer",
+    "type": "action",
+    "text": "Nếu cả hai thoải mái, hãy dành cho nhau một nụ hôn thật dịu dàng."
+  },
+  {
+    "id": "WC-009",
+    "deckId": "wild-card",
+    "depth": "getting-closer",
+    "type": "action",
+    "text": "Kể một câu chuyện vui với mục tiêu khiến đối phương bật cười."
+  },
+  {
+    "id": "WC-010",
+    "deckId": "wild-card",
+    "depth": "beneath-the-surface",
+    "type": "action",
+    "text": "Nhắm mắt và lắng nghe đối phương nói một điều yêu thương dành cho mình."
+  },
+  {
+    "id": "WC-011",
+    "deckId": "wild-card",
+    "depth": "getting-closer",
+    "type": "action",
+    "text": "Viết một lời nhắn ngắn trên lòng bàn tay đối phương bằng ngón tay, để người ấy đoán."
+  },
+  {
+    "id": "WC-012",
+    "deckId": "wild-card",
+    "depth": "getting-closer",
+    "type": "action",
+    "text": "Mỗi người đề xuất một hoạt động cho buổi hẹn tiếp theo, rồi cùng chọn một hoạt động cả hai đều thích."
+  },
+  {
+    "id": "WC-013",
+    "deckId": "wild-card",
+    "depth": "getting-closer",
+    "type": "action",
+    "text": "Thử vẽ chân dung của nhau, dù có đẹp hay không."
+  },
+  {
+    "id": "WC-014",
+    "deckId": "wild-card",
+    "depth": "beneath-the-surface",
+    "type": "action",
+    "text": "Nói một lời động viên mà mình nghĩ đối phương đang cần được nghe."
+  },
+  {
+    "id": "WC-015",
+    "deckId": "wild-card",
+    "depth": "getting-closer",
+    "type": "action",
+    "text": "Cùng tạo một cái bắt tay bí mật chỉ thuộc về hai đứa."
+  },
+  {
+    "id": "WC-016",
+    "deckId": "wild-card",
+    "depth": "beneath-the-surface",
+    "type": "action",
+    "text": "Hoàn thành câu nói: Mình mong rằng dù ngoài kia có chuyện gì xảy ra, khi ở bên nhau, chúng mình vẫn có thể…"
+  },
+  {
+    "id": "WC-017",
+    "deckId": "wild-card",
+    "depth": "getting-closer",
+    "type": "action",
+    "text": "Mỗi người kể một điều tốt đẹp mà mình nhận thấy ở đối phương trong thời gian gần đây."
+  },
+  {
+    "id": "WC-018",
+    "deckId": "wild-card",
+    "depth": "getting-closer",
+    "type": "action",
+    "text": "Dành một phút ngồi cạnh nhau trong im lặng, không điện thoại, không cần nói gì."
+  },
+  {
+    "id": "WC-019",
+    "deckId": "wild-card",
+    "depth": "getting-closer",
+    "type": "action",
+    "text": "Gửi đến đối phương một lời chúc dành riêng cho ngày mai."
+  },
+  {
+    "id": "WC-020",
+    "deckId": "wild-card",
+    "depth": "getting-closer",
+    "type": "action",
+    "text": "Hãy nói lời yêu thương theo cách của riêng mình, không sử dụng ba chữ Anh yêu em hoặc Em yêu anh."
+  }
+]
